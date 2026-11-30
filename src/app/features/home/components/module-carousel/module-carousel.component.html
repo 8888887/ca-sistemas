@@ -6,8 +6,12 @@
     <button type="button" class="carousel-arrow previous" [attr.aria-label]="'Módulo anterior' | translate" (click)="move(-1)"><app-icon name="arrow" /></button>
     <article class="module-card" [attr.aria-live]="rotating() ? 'off' : 'polite'" aria-atomic="true">
       <div class="module-copy" appReveal="left">
-        <h3>{{ active().label | translate }}</h3>
-        <p>{{ active().description | translate }}</p>
+        <h3>{{ (active().slug === 'gestion-del-talento-humano' ? 'Plataforma de Gestión de Talento' : active().label) | translate }}</h3>
+        @if (active().slug === 'gestion-del-talento-humano') {
+          <p class="talent-description">{{ 'Empresarial-RH gestiona reclutamiento y selección, onboarding, descriptivos de puestos, encuestas y evaluaciones de desempeño.' | translate }} <strong>{{ 'Organiza y optimiza' | translate }}</strong> {{ 'el desarrollo de tu equipo con' | translate }} <strong>{{ 'datos seguros y accesibles' | translate }}</strong> {{ 'en la nube.' | translate }}</p>
+        } @else {
+          <p>{{ active().description | translate }}</p>
+        }
         <a class="more-link" [routerLink]="['/soluciones', active().slug]"><span>{{ 'Ver más' | translate }}</span><app-icon name="arrow" /></a>
       </div>
       <img appReveal="right" [appRevealDelay]="80" [src]="'/images/' + images[index()]" [alt]="active().label | translate" loading="lazy" width="414" height="296">

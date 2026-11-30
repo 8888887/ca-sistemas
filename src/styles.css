@@ -28,7 +28,7 @@ button:disabled { cursor: default; }
 ::selection { color: #fff; background: #007fac; }
 [id] { scroll-margin-top: 24px; }
 .container { width: min(1180px, calc(100% - 80px)); margin-inline: auto; }
-.section-title { margin: 0 0 24px; color: var(--navy); font-size: 42.4px; font-weight: 750; line-height: 1.35; text-align: center; letter-spacing: -.7px; }
+.section-title { margin: 0 0 34px; color: var(--navy); font-size: 42.4px; font-weight: 750; line-height: 1.35; text-align: center; letter-spacing: -.7px; }
 .section-title span { background: linear-gradient(100deg,#245b90,#009dc6); color: transparent; background-clip: text; }
 .button { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 44px; padding: 11px 22px; border: 0; border-radius: 30px; background: var(--cyan); color: #fff; text-align: center; text-decoration: none; font-size: 13.6px; font-weight: 700; transition: transform .18s, box-shadow .18s; }
 .button:hover { transform: translateY(-2px); box-shadow: 0 5px 15px #00294b25; }

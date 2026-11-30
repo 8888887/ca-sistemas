@@ -1,5 +1,15 @@
 /** Spanish source text is the lookup key; product and company names stay unchanged. */
 export const EN_TRANSLATIONS: Readonly<Record<string, string>> = {
+  'Software integral de Planillas, Asistencia, Gestión del Talento y Seguridad y Salud Ocupacional, personalizable y conforme a la normativa laboral.': 'Integrated software for Payroll, Attendance, Talent Management and Occupational Health and Safety, customizable and compliant with labor regulations.',
+  'Automatiza tu operación, reduce tiempos y costos en una sola plataforma.': 'Automate your operations and reduce time and costs on a single platform.',
+  'Rapidez comprobada': 'Proven speed',
+  'Cumplimiento legal': 'Legal compliance',
+  'Plataforma de Gestión de Talento': 'Talent Management Platform',
+  'Empresarial-RH gestiona reclutamiento y selección, onboarding, descriptivos de puestos, encuestas y evaluaciones de desempeño.': 'Empresarial-RH manages recruitment and selection, onboarding, job descriptions, surveys and performance evaluations.',
+  'Organiza y optimiza': 'Organize and optimize',
+  'el desarrollo de tu equipo con': 'your team’s development with',
+  'datos seguros y accesibles': 'secure and accessible data',
+  'en la nube.': 'in the cloud.',
   'Términos y condiciones': 'Terms and conditions',
   'Libro de reclamaciones': 'Complaints book',
   'Libro de': 'Book of',

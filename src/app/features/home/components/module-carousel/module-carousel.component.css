@@ -3,6 +3,8 @@
 .module-card { display: grid; grid-template-columns: 1.5fr 1fr; gap: 30px; align-items: center; padding: 45px 75px; min-height: 365px; border: 1px solid transparent; border-radius: 28px; background: linear-gradient(var(--surface),var(--surface)) padding-box, linear-gradient(120deg,#ff747a,#ffce57,#00d4b6,#00a8df) border-box; }
 h3 { max-width: 430px; margin: 0 0 22px; font-weight: 400; font-size: 32px; line-height: 1.35; }
 p { font-size: 16px; line-height: 1.8; margin: 0 0 24px; }
+.talent-description { text-align: justify; }
+.talent-description strong { font-weight: 800; }
 img { width: 100%; height: auto; max-height: 265px; object-fit: contain; }
 .more-link { display: inline-flex; align-items: center; gap: 4px; background: linear-gradient(90deg,var(--navy),var(--cyan)); border-radius: 24px; padding: 5px; text-decoration: none; color: white; }
 .more-link span { border-radius: 24px; min-width: 130px; padding: 4px 18px; background: white; color: #00446d; font-size: 12.8px; font-weight: 700; text-align: center; }

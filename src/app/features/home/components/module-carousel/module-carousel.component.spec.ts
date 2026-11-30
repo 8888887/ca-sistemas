@@ -55,7 +55,7 @@ describe('ModuleCarouselComponent', () => {
     tick(4999);
     expect(title()).toBe('Planillas y Control de Asistencia');
     tick(1);
-    expect(title()).toBe('Gestión del Talento Humano');
+    expect(title()).toBe('Plataforma de Gestión de Talento');
     expect(host.querySelector('.module-card img')!.getAttribute('src')).toContain('module-talent.webp');
     expect(host.querySelector('.more-link')!.getAttribute('href')).toBe('/soluciones/gestion-del-talento-humano');
     tick(20000);
@@ -79,7 +79,7 @@ describe('ModuleCarouselComponent', () => {
     expect(host.querySelector('.module-card')!.getAttribute('aria-live')).toBe('polite');
     section.dispatchEvent(new FocusEvent('focusout', { relatedTarget: null }));
     tick(5000);
-    expect(title()).toBe('Gestión del Talento Humano');
+    expect(title()).toBe('Plataforma de Gestión de Talento');
     tick(5000);
     expect(title()).toBe('Salud y Seguridad Ocupacional');
   }));
@@ -91,6 +91,6 @@ describe('ModuleCarouselComponent', () => {
     expect(title()).toBe('Planillas y Control de Asistencia');
     expect(host.querySelector('.module-card')!.getAttribute('aria-live')).toBe('polite');
     host.querySelector<HTMLButtonElement>('.next')!.click();
-    expect(title()).toBe('Gestión del Talento Humano');
+    expect(title()).toBe('Plataforma de Gestión de Talento');
   }));
 });
