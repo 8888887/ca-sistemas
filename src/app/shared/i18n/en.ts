@@ -1,5 +1,10 @@
 /** Spanish source text is the lookup key; product and company names stay unchanged. */
 export const EN_TRANSLATIONS: Readonly<Record<string, string>> = {
+  'Data Center Tier IV /': 'Tier IV Data Center /',
+  'Multi-régimen y': 'Multi-regime and',
+  'Multiempresa': 'Multi-company',
+  '100% Web y': '100% Web and',
+  'Móvil': 'Mobile',
   'Software integral de Planillas, Asistencia, Gestión del Talento y Seguridad y Salud Ocupacional, personalizable y conforme a la normativa laboral.': 'Integrated software for Payroll, Attendance, Talent Management and Occupational Health and Safety, customizable and compliant with labor regulations.',
   'Automatiza tu operación, reduce tiempos y costos en una sola plataforma.': 'Automate your operations and reduce time and costs on a single platform.',
   'Rapidez comprobada': 'Proven speed',
