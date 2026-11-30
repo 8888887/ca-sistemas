@@ -5,15 +5,16 @@
 h1 { margin: 0; font-size: 52.59px; line-height: 1.04; font-weight: 800; letter-spacing: -.9px; }
 h1 span { color: #61cce9; }
 .hero-description { margin: 24px 0 32px; font-size: 13.28px; font-weight: 500; line-height: 1.65; text-align: justify; }
+.hero-description strong { font-weight: 800; }
 .hero-actions { display: flex; gap: 26px; }
 .hero-actions .button { min-width: 190px; font-size: 12.48px; min-height: 40px; }
 .hero-visual { position: relative; margin-inline: 5px 18px; }
-.hero-photo { width: 100%; aspect-ratio: 425/337; height: auto; object-fit: cover; border-radius: 20px; }
+.hero-photo { width: 100%; aspect-ratio: 1408/1117; height: auto; object-fit: cover; border-radius: 20px; }
 .trust-badge { position: absolute; display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px 5px 7px; border-radius: 14px; background: #fff; color: #034467; box-shadow: 0 3px 3px #0005; font-size: 9.6px; line-height: 1.15; }
-.badge-icon { display: grid; place-items: center; color: #fff; background: #0756ed; width: 30px; height: 30px; border-radius: 999px; }
+.badge-icon { display: grid; flex-shrink: 0; place-items: center; color: #fff; background: #0756ed; width: 30px; height: 30px; border-radius: 999px; }
 .badge-icon app-icon { width: 22px; height: 22px; }
 .security { left: -42px; top: 10%; }
-.security-label { max-width: 64px; font-weight: 700; }
+.badge-label { max-width: 110px; font-weight: 700; line-height: 1.25; }
 .speed { top: 8%; right: 20%; }
 .speed .badge-icon { background: #e4b000; }
 .compliance { right: -36px; bottom: 5%; }
@@ -26,3 +27,4 @@ h1 span { color: #61cce9; }
 @media (max-width: 760px) { .trust-strip { font-size: 20px; } }
 @media (max-width: 600px) { h1 { font-size: 40.8px; } .trust-strip { font-size: 16px; } }
 @media (max-width: 480px) { h1 { font-size: 32px; } }
+@media (max-width: 1000px) and (min-width: 761px), (max-width: 480px) { .speed { top: -16px; right: 0; } .security { top: 20%; } }

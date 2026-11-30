@@ -3,7 +3,7 @@ import { FaqItem } from '../../../../../../shared/models/faq.model';
 export const DATA_CENTER_HERO_DESCRIPTION = 'En CA Sistemas Empresariales te brindamos una solución robusta de alojamiento en Data Center Tier IV, diseñada para garantizar la continuidad operativa, la seguridad y el rendimiento de tu infraestructura crítica.';
 
 export const DATA_CENTER_OVERVIEW = [
-  'En CA Sistemas Empresariales ponemos a tu disposición un servicio de hosting empresarial en Data Center Tier IV, certificado con ISO 27001, para garantizar que tu información esté siempre segura, accesible y disponible.',
+  'En CA Sistemas Empresariales ponemos a tu disposición un servicio de hosting empresarial en Certificación ISO 27001 / Tier IV, Multi-régimen y Multiempresa, o 100% Web y Móvil, para garantizar que tu información esté siempre segura, accesible y disponible.',
   'Asegura el funcionamiento ininterrumpido de tus aplicaciones, bases de datos, servidores y sistemas con la más alta calidad del mercado.',
   '¿Qué significa alojarse en un Data Center Tier IV?',
   'Es operar en el más alto estándar de infraestructura tecnológica. Un Data Center Tier IV garantiza redundancia total, tolerancia a fallos y un uptime del 99.995%, ideal para empresas que no pueden detener su operación ni un segundo.',

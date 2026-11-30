@@ -1,8 +1,10 @@
-<section class="modules container" aria-labelledby="modules-title" [attr.aria-roledescription]="'carrusel' | translate">
+<section class="modules container" aria-labelledby="modules-title" [attr.aria-roledescription]="'carrusel' | translate"
+  (mouseenter)="hovered.set(true)" (mouseleave)="hovered.set(false)"
+  (focusin)="focused.set(true)" (focusout)="onFocusOut($event)">
   <h2 appReveal="left" class="section-title" id="modules-title">{{ 'Cinco módulos, una misma' | translate }} <span>{{ 'Plataforma' | translate }}</span></h2>
   <div class="carousel-shell">
     <button type="button" class="carousel-arrow previous" [attr.aria-label]="'Módulo anterior' | translate" (click)="move(-1)"><app-icon name="arrow" /></button>
-    <article class="module-card" aria-live="polite" aria-atomic="true">
+    <article class="module-card" [attr.aria-live]="rotating() ? 'off' : 'polite'" aria-atomic="true">
       <div class="module-copy" appReveal="left">
         <h3>{{ active().label | translate }}</h3>
         <p>{{ active().description | translate }}</p>

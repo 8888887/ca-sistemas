@@ -1,0 +1,53 @@
+<div class="complaints-page container">
+  <h1>{{ 'Libro de' | translate }} <span>{{ 'Reclamaciones' | translate }}</span></h1>
+  <p class="introduction">{{ 'Completa los datos solicitados. Los campos con * son obligatorios.' | translate }}</p>
+  <form [formGroup]="form" (ngSubmit)="submit()" novalidate aria-describedby="complaints-notice">
+    @for (section of sections; track section.id) {
+      @if (section.id !== 'holder' || representative()) {
+        <section [attr.aria-labelledby]="section.id + '-title'">
+          <h2 [id]="section.id + '-title'">{{ section.heading | translate }}</h2>
+          @for (field of section.fields; track field.name) {
+            <div class="field-row">
+              <label [for]="'complaint-' + field.name">{{ field.label | translate }} @if (field.required) { <span aria-hidden="true">*</span> }</label>
+              <div class="field-control">
+                @switch (field.kind) {
+                  @case ('select') {
+                    <select [id]="'complaint-' + field.name" [formControlName]="field.name" [required]="field.required"
+                      [attr.aria-invalid]="invalid(field.name)" [attr.aria-describedby]="invalid(field.name) ? field.name + '-error' : null">
+                      <option value="">{{ 'Selecciona' | translate }}</option>
+                      @for (option of field.options; track option) {
+                        <option [value]="option">{{ option | translate }}</option>
+                      }
+                    </select>
+                  }
+                  @case ('textarea') {
+                    <textarea [id]="'complaint-' + field.name" [formControlName]="field.name" [required]="field.required" maxlength="5000" rows="4"
+                      [attr.aria-invalid]="invalid(field.name)" [attr.aria-describedby]="invalid(field.name) ? field.name + '-error' : null"></textarea>
+                  }
+                  @default {
+                    <input [id]="'complaint-' + field.name" [type]="field.kind" [formControlName]="field.name" [required]="field.required"
+                      [attr.autocomplete]="field.autocomplete || 'off'" [attr.min]="field.kind === 'number' ? 0 : null"
+                      [attr.step]="field.kind === 'number' ? '0.01' : null" [attr.maxlength]="field.kind === 'number' ? null : 250"
+                      [attr.aria-invalid]="invalid(field.name)" [attr.aria-describedby]="invalid(field.name) ? field.name + '-error' : null">
+                  }
+                }
+                @if (invalid(field.name)) {
+                  <span class="field-error" [id]="field.name + '-error'">{{ (form.controls[field.name].hasError('required') ? 'Completa este campo.' : 'Ingresa un valor válido.') | translate }}</span>
+                }
+              </div>
+            </div>
+          }
+        </section>
+      }
+    }
+    <button type="submit">{{ 'Enviar' | translate }}</button>
+    <p class="form-status" role="status" aria-live="polite">
+      @if (validated()) {
+        {{ 'Formulario validado. El envío real requiere conexión con el servidor.' | translate }}
+      } @else if (submitted() && form.invalid) {
+        {{ 'Revisa los campos marcados antes de continuar.' | translate }}
+      }
+    </p>
+    <p class="prototype-notice" id="complaints-notice">{{ 'Prototipo: no transmite datos ni registra reclamaciones oficiales.' | translate }}</p>
+  </form>
+</div>

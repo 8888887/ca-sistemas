@@ -1,0 +1,13 @@
+<article class="privacy-policy container" aria-labelledby="privacy-title">
+  <h1 id="privacy-title">{{ 'Política de Privacidad' | translate }}</h1>
+  <p>{{ introduction | translate }}</p>
+  @for (section of sections; track section.id) {
+    <section [attr.aria-labelledby]="section.id">
+      <h2 [id]="section.id">{{ section.heading | translate }}</h2>
+      @for (paragraph of section.paragraphs; track paragraph) {
+        <p>{{ paragraph | translate }}</p>
+      }
+    </section>
+  }
+  <p class="policy-credit">{{ 'Esta política de privacidad fue desarrollada por' | translate }} <a routerLink="/">CA Sistemas Empresariales</a></p>
+</article>

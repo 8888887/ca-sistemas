@@ -1,0 +1,9 @@
+:host { display: block; background: white; }
+.privacy-policy { max-width: 1000px; padding-top: 170px; padding-bottom: 72px; }
+h1 { margin: 0 0 32px; color: var(--navy); font-size: 44px; line-height: 1.2; }
+h2 { margin: 32px 0 14px; color: var(--navy); font-size: 24px; line-height: 1.3; }
+p { margin: 0 0 18px; color: #466079; font-size: 16px; line-height: 1.8; overflow-wrap: anywhere; }
+.policy-credit { margin-top: 36px; }
+a { color: #007897; text-underline-offset: 3px; }
+a:hover { color: var(--navy); }
+@media (max-width: 760px) { .privacy-policy { padding-top: 130px; padding-bottom: 44px; } h1 { font-size: 32px; margin-bottom: 24px; } h2 { font-size: 22px; } p { font-size: 15px; } }

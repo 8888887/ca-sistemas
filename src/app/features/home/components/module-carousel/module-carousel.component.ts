@@ -1,6 +1,7 @@
 import { RevealDirective } from '../../../../shared/directives/reveal/reveal.directive';
 import { TranslatePipe } from '../../../../shared/i18n/translate.pipe';
-import { ChangeDetectionStrategy, Component, computed, signal } from '@angular/core';
+import { DOCUMENT, isPlatformBrowser } from '@angular/common';
+import { ChangeDetectionStrategy, Component, DestroyRef, PLATFORM_ID, computed, inject, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { PLATFORM_SOLUTIONS } from '../../../../core/config/solutions.data';
 import { IconComponent } from '../../../../shared/ui/icon/icon.component';
@@ -13,10 +14,39 @@ import { IconComponent } from '../../../../shared/ui/icon/icon.component';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class ModuleCarouselComponent {
-  protected readonly modules = [PLATFORM_SOLUTIONS[2], PLATFORM_SOLUTIONS[0], PLATFORM_SOLUTIONS[1], PLATFORM_SOLUTIONS[3], PLATFORM_SOLUTIONS[4]];
+  protected readonly modules = [PLATFORM_SOLUTIONS[0], PLATFORM_SOLUTIONS[2], PLATFORM_SOLUTIONS[1], PLATFORM_SOLUTIONS[3], PLATFORM_SOLUTIONS[4]];
   protected readonly index = signal(0);
   protected readonly active = computed(() => this.modules[this.index()]);
-  protected readonly images = ['module-talent.webp', 'module-payroll.webp', 'module-safety.webp', 'module-talent.webp', 'module-payroll.webp'];
+  protected readonly images = ['module-payroll.webp', 'module-talent.webp', 'module-safety.webp', 'module-talent.webp', 'module-payroll.webp'];
+  private readonly document = inject(DOCUMENT);
+  private readonly view = this.document.defaultView;
+  private readonly browser = isPlatformBrowser(inject(PLATFORM_ID));
+  private readonly preference = this.browser ? this.view?.matchMedia?.('(prefers-reduced-motion: reduce)') : undefined;
+  protected readonly rotationEnabled = signal(!this.preference?.matches);
+  protected readonly hovered = signal(false);
+  protected readonly focused = signal(false);
+  private readonly hidden = signal(this.document.hidden);
+  protected readonly rotating = computed(() => this.rotationEnabled() && !this.hovered() && !this.focused() && !this.hidden());
+
+  constructor() {
+    if (!this.browser || !this.view) return;
+    const interval = this.view.setInterval(() => {
+      if (this.rotating()) this.move(1);
+    }, 5000);
+    const preferenceChanged = () => this.rotationEnabled.set(!this.preference?.matches);
+    const visibilityChanged = () => this.hidden.set(this.document.hidden);
+    this.preference?.addEventListener('change', preferenceChanged);
+    this.document.addEventListener('visibilitychange', visibilityChanged);
+    inject(DestroyRef).onDestroy(() => {
+      this.view!.clearInterval(interval);
+      this.preference?.removeEventListener('change', preferenceChanged);
+      this.document.removeEventListener('visibilitychange', visibilityChanged);
+    });
+  }
+
+  protected onFocusOut(event: FocusEvent): void {
+    this.focused.set(event.relatedTarget instanceof Node && (event.currentTarget as HTMLElement).contains(event.relatedTarget));
+  }
 
   protected move(direction: number): void {
     this.index.update(index => (index + direction + this.modules.length) % this.modules.length);

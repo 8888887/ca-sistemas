@@ -18,7 +18,10 @@
       <h2>{{ 'La empresa' | translate }}</h2>
       <a routerLink="/nosotros">{{ 'Nosotros' | translate }}</a>
       <a routerLink="/" fragment="contacto">{{ 'Contactos' | translate }}</a>
-      <a [href]="'mailto:' + contact.email + '?subject=Trabaja%20con%20nosotros'">{{ 'Trabaja con nosotros' | translate }}</a>
+      <a href="https://talento.empresarial-rh.com/Talento/usuario/iniciarSesion" target="_blank" rel="noopener noreferrer">{{ 'Trabaja con nosotros' | translate }}</a>
+      <a routerLink="/politica-de-privacidad/">{{ 'Política de privacidad' | translate }}</a>
+      <a routerLink="/terminos-y-condiciones/">{{ 'Términos y condiciones' | translate }}</a>
+      <a routerLink="/libro-de-reclamaciones/">{{ 'Libro de reclamaciones' | translate }}</a>
       <h2 class="social-title">{{ 'Redes' | translate }}</h2>
       <div class="social-links">
         @for (social of contact.social; track social.label) {
@@ -28,7 +31,7 @@
         }
       </div>
     </div>
-    <p class="footer-tagline">{{ 'El mejor' | translate }} <span>Software</span> {{ 'para' | translate }}<br>{{ 'transformar' | translate }} <span>{{ 'tu negocio' | translate }}</span></p>
+    <p class="footer-tagline">{{ 'Tu' | translate }} <span>software</span> {{ 'integral de RR. HH.' | translate }}<br>{{ 'personalizable y conforme a ley' | translate }}</p>
   </div>
   <div class="container copyright">© Copyright {{ year }} CA SISTEMAS - {{ 'Todos los derechos reservados' | translate }}</div>
 </footer>
