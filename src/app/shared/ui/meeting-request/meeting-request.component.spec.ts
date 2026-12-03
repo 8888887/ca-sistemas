@@ -38,7 +38,7 @@ describe('MeetingRequestComponent', () => {
     submit();
     fixture.detectChanges();
     expect(open).not.toHaveBeenCalled();
-    expect(host.querySelectorAll('[aria-invalid="true"]').length).toBe(4);
+    expect(host.querySelectorAll('[aria-invalid="true"]').length).toBe(5);
   });
 
   it('supports service choices and translates their label and validation without losing the selection', () => {
@@ -51,6 +51,7 @@ describe('MeetingRequestComponent', () => {
     fixture.detectChanges();
     expect(host.querySelector('label[for="meeting-platform"]')!.textContent).toBe('¿Qué servicio necesitas?');
     expect(host.querySelector('#meeting-platform-error')!.textContent).toContain('Selecciona un servicio.');
+    fill('#meeting-company', 'Empresa & Asociados');
     fill('#meeting-email', 'ana@example.com');
     fill('#meeting-phone', '+51 999 888 777');
     fill('#meeting-platform', 'auditoria-laboral', 'change');
@@ -75,6 +76,12 @@ describe('MeetingRequestComponent', () => {
     fill('#meeting-email', 'ana@example.com');
     submit();
     expect(open).not.toHaveBeenCalled();
+    fill('#meeting-company', '   ');
+    submit();
+    expect(open).not.toHaveBeenCalled();
+    fill('#meeting-company', 'Empresa & Asociados');
+    submit();
+    expect(open).not.toHaveBeenCalled();
     host.querySelector<HTMLInputElement>('#meeting-permission')!.click();
     submit();
     fixture.detectChanges();
@@ -83,11 +90,13 @@ describe('MeetingRequestComponent', () => {
     expect(destination.origin + destination.pathname).toBe('https://wa.me/51967367101');
     expect(destination.searchParams.get('text')).toContain('Planillas y Control de Asistencia');
     expect(destination.searchParams.get('text')).toContain('ana@example.com');
+    expect(destination.searchParams.get('text')).toContain('Nombre de la empresa: Empresa & Asociados');
     expect(host.querySelector('[role="status"]')!.textContent).toContain('Confirma el envío');
   });
 
   it('keeps entered data and prepares the selected platform in English', () => {
     const open = spyOn(window, 'open');
+    fill('#meeting-company', 'Empresa & Asociados');
     fill('#meeting-email', 'ana@example.com');
     fill('#meeting-phone', '+51 999 888 777');
     fill('#meeting-platform', 'planillas', 'change');
@@ -99,6 +108,8 @@ describe('MeetingRequestComponent', () => {
     submit();
     const destination = new URL(String(open.calls.mostRecent().args[0]));
     expect(destination.searchParams.get('text')).toContain('schedule a meeting about Payroll and Attendance Control');
+    expect(destination.searchParams.get('text')).toContain('Company name: Empresa & Asociados');
+    expect(destination.searchParams.get('text')).toContain('Corporate email: ana@example.com');
     expect(host.querySelector<HTMLSelectElement>('#meeting-platform')!.value).toBe('planillas');
   });
 });

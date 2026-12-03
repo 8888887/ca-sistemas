@@ -15,13 +15,18 @@
       </div>
     </div>
     <div class="field">
-      <label class="sr-only" for="contact-company">{{ 'Empresa' | translate }}</label>
-      <input id="contact-company" formControlName="company" [placeholder]="'Empresa' | translate" autocomplete="organization" maxlength="150" required [attr.aria-invalid]="invalid('company')" aria-describedby="company-error">
+      <label class="sr-only" for="contact-company">{{ 'Nombre de la empresa' | translate }}</label>
+      <input id="contact-company" formControlName="company" [placeholder]="'Nombre de la empresa' | translate" autocomplete="organization" maxlength="150" required [attr.aria-invalid]="invalid('company')" aria-describedby="company-error">
       <span id="company-error" class="error">@if (invalid('company')) { {{ 'Ingresa tu empresa.' | translate }} }</span>
     </div>
     <div class="field">
-      <label class="sr-only" for="contact-message">{{ '¿Qué proceso deseas automatizar?' | translate }}</label>
-      <textarea id="contact-message" formControlName="message" [placeholder]="'¿Qué proceso deseas automatizar?' | translate" rows="4" maxlength="1500" required [attr.aria-invalid]="invalid('message')" aria-describedby="message-error"></textarea>
+      <label class="sr-only" for="contact-email">{{ 'E-mail corporativo' | translate }}</label>
+      <input id="contact-email" formControlName="email" type="email" [placeholder]="'E-mail corporativo' | translate" autocomplete="email" maxlength="150" required [attr.aria-invalid]="invalid('email')" aria-describedby="contact-email-error">
+      <span id="contact-email-error" class="error">@if (invalid('email')) { {{ 'Ingresa un correo válido.' | translate }} }</span>
+    </div>
+    <div class="field">
+      <label class="sr-only" for="contact-message">{{ '¿Cuál es tu necesidad y qué módulo deseas adquirir?' | translate }}</label>
+      <textarea id="contact-message" formControlName="message" [placeholder]="'¿Cuál es tu necesidad y qué módulo deseas adquirir?' | translate" rows="4" maxlength="1500" required [attr.aria-invalid]="invalid('message')" aria-describedby="message-error"></textarea>
       <span id="message-error" class="error">@if (invalid('message')) { {{ 'Cuéntanos qué necesitas.' | translate }} }</span>
     </div>
     <button type="submit" class="button button-gradient">{{ 'Enviar' | translate }}</button>

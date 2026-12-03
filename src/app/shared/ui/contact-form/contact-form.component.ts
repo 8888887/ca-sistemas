@@ -22,6 +22,7 @@ export class ContactFormComponent {
     name: ['', [Validators.required, Validators.pattern(/\S/), Validators.maxLength(100)]],
     phone: ['', [Validators.required, Validators.pattern(/^\+?[\d\s()-]{7,20}$/)]],
     company: ['', [Validators.required, Validators.pattern(/\S/), Validators.maxLength(150)]],
+    email: ['', [Validators.required, Validators.email, Validators.maxLength(150)]],
     message: ['', [Validators.required, Validators.pattern(/\S/), Validators.maxLength(1500)]],
   });
 
@@ -32,10 +33,11 @@ export class ContactFormComponent {
   protected submit(): void {
     this.form.markAllAsTouched();
     if (this.form.invalid) return;
-    const { name, phone, company, message } = this.form.getRawValue();
+    const { name, phone, company, email, message } = this.form.getRawValue();
     const text = [
       this.language.translate('Hola, soy {name} de {company}.', { name: name.trim(), company: company.trim() }),
       this.language.translate('Celular: {phone}', { phone: phone.trim() }),
+      this.language.translate('E-mail corporativo: {email}', { email: email.trim() }),
       this.language.translate('Consulta: {message}', { message: message.trim() }),
     ].join('\n');
     this.document.defaultView?.open(`${this.whatsappUrl()}?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer');

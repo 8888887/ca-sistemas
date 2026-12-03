@@ -81,7 +81,7 @@ describe('ModuleCarouselComponent', () => {
     tick(5000);
     expect(title()).toBe('Plataforma de Gestión de Talento');
     tick(5000);
-    expect(title()).toBe('Salud y Seguridad Ocupacional');
+    expect(title()).toBe('Seguridad y Salud Ocupacional');
   }));
 
   it('respects reduced motion and still supports manual navigation', fakeAsync(() => {

@@ -2,7 +2,7 @@ import { ServiceGroup, Solution } from '../../shared/models/navigation.model';
 
 export const PLATFORM_SOLUTIONS: readonly Solution[] = [
   { slug: 'planillas-y-control-de-asistencia', label: 'Planillas y Control de Asistencia', icon: 'payroll', description: 'Centraliza la gestión de planillas y el control de asistencia de tu equipo.' },
-  { slug: 'salud-y-seguridad-ocupacional', label: 'Salud y Seguridad Ocupacional', icon: 'shield', description: 'Organiza la gestión de salud y seguridad ocupacional de tu empresa.' },
+  { slug: 'salud-y-seguridad-ocupacional', label: 'Seguridad y Salud Ocupacional', icon: 'shield', description: 'Organiza la gestión de salud y seguridad ocupacional de tu empresa.' },
   { slug: 'gestion-del-talento-humano', label: 'Gestión del Talento Humano', icon: 'talent', description: 'Empresarial-RH gestiona onboarding, descriptivos de puestos, encuestas y evaluaciones de desempeño. Organiza y optimiza el desarrollo de tu equipo con datos seguros y accesibles en la nube.' },
   { slug: 'hostigamiento-laboral-y-sexual', label: 'Hostigamiento Laboral y Sexual', icon: 'hand', description: 'Conoce nuestra solución para la gestión del hostigamiento laboral y sexual.' },
   { slug: 'e-learning', label: 'E-Learning', icon: 'learning', description: 'Acompaña el aprendizaje y el desarrollo de tus colaboradores.' },

@@ -2,9 +2,10 @@
   <div class="container footer-grid">
     <div class="contact-column">
       <a routerLink="/" [attr.aria-label]="'CA Sistemas, inicio' | translate"><app-brand-logo [light]="true" /></a>
-      <a [href]="'tel:' + contact.phone">{{ contact.phoneLabel }}</a>
-      <a [href]="'mailto:' + contact.email">{{ contact.email }}</a>
       @for (address of contact.addresses; track address) { <p>{{ address }}</p> }
+      <a [href]="'tel:' + contact.phone">{{ contact.phoneLabel }}</a>
+      <a [href]="'tel:' + contact.phone">+51 (01) 7480181</a>
+      <a [href]="'mailto:' + contact.email">{{ contact.email }}</a>
     </div>
     <div class="footer-column">
       <h2>{{ 'Productos' | translate }}</h2>

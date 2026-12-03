@@ -1,5 +1,12 @@
 /** Spanish source text is the lookup key; product and company names stay unchanged. */
 export const EN_TRANSLATIONS: Readonly<Record<string, string>> = {
+  'Asesora de CA Sistemas con una laptop': 'CA Sistemas advisor holding a laptop',
+  '¿Cuál es tu necesidad y qué módulo deseas adquirir?': 'What do you need, and which module would you like to purchase?',
+  'Nombre de la empresa': 'Company name',
+  'E-mail corporativo': 'Corporate email',
+  'Nombre de la empresa: {company}': 'Company name: {company}',
+  'E-mail corporativo: {email}': 'Corporate email: {email}',
+  'Seguridad y Salud Ocupacional': 'Occupational Health and Safety',
   'Data Center Tier IV /': 'Tier IV Data Center /',
   'Multi-régimen y': 'Multi-regime and',
   'Multiempresa': 'Multi-company',
