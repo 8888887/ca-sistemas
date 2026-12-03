@@ -1,9 +1,18 @@
 import { FaqItem } from '../../../../../shared/models/faq.model';
 
 export const ATTENDANCE_BENEFITS = [
-  'Control de horarios y registros de asistencia',
-  'Seguimiento de ausencias y horas extras',
-  'Información organizada para generar planillas',
+  {
+    title: 'Legajo Digital y Contratos:',
+    description: 'Centraliza la documentación del trabajador con control automatizado de contratos y vencimientos.',
+  },
+  {
+    title: 'Control de Asistencia y Planillas:',
+    description: 'Programa y gestiona horarios, turnos rotativos, tareo, ausencias y horas extras para calcular nóminas con precisión y sin reprocesos.',
+  },
+  {
+    title: 'Interfaces y Portal del Colaborador:',
+    description: 'Genera archivos para entidades del Estado, bancos y aseguradoras, y brinda autogestión de boletas y solicitudes a tu equipo.',
+  },
 ] as const;
 
 export const REPORTING_BENEFITS = [
@@ -14,8 +23,8 @@ export const REPORTING_BENEFITS = [
 
 export const PAYROLL_FAQS: readonly FaqItem[] = [
   {
-    question: '¿Qué puedo controlar con el módulo de asistencia?',
-    answer: 'Horarios, ausencias y horas extras de tus colaboradores, con información centralizada para facilitar la gestión administrativa.',
+    question: '¿Qué puedo gestionar y procesar con el módulo de Planillas y Control de Asistencia?',
+    answer: 'Programación y gestión de horarios, turnos rotativos, tareo, ausencias y horas extras de tus colaboradores, vacaciones, excepciones, con información centralizada para facilitar la gestión administrativa, manejo de cuentas corrientes, conceptos variables, conceptos fijos, cálculo e interfaces.',
   },
   {
     question: '¿Se integra con otros módulos?',

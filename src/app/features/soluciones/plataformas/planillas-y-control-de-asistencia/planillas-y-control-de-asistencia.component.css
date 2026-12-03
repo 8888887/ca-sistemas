@@ -4,9 +4,8 @@
 .module-label { display: table; margin: 0; padding: 3px 16px; border: 2px solid white; border-radius: 24px; font-size: 16px; line-height: 1.4; font-weight: 700; }
 .hero-content { display: grid; grid-template-columns: minmax(0,.9fr) minmax(0,1.1fr); gap: 44px; align-items: center; min-height: 280px; margin-top: 20px; }
 .hero-copy { min-width: 0; }
-h1 { margin: 0 0 20px; font-size: 52px; line-height: 1.04; font-weight: 800; letter-spacing: -1px; }
+h1 { margin: 0 0 20px; font-size: 30px; line-height: 1.2; font-weight: 800; letter-spacing: -.4px; }
 .hero-title-accent { color: #75d5ef; }
-.hero-title-detail { display: block; max-width: 400px; }
 .hero-copy p { margin: 0; font-size: 16px; line-height: 1.45; text-align: justify; }
 .hero-content img { width: 100%; height: auto; border-radius: 4px; }
 .payroll-feature { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.1fr); align-items: center; gap: 54px; padding-top: 44px; }

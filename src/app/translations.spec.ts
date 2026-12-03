@@ -33,7 +33,7 @@ describe('Site translations', () => {
       ...SECTORS.map(sector => sector.name),
       ...TESTIMONIALS.map(item => item.sector),
       ...CERTIFICATIONS.map(item => item.description),
-      ...ATTENDANCE_BENEFITS,
+      ...ATTENDANCE_BENEFITS.flatMap(item => [item.title, item.description]),
       ...REPORTING_BENEFITS,
       ...PAYROLL_FAQS.flatMap(item => [item.question, item.answer]),
       ...SAFETY_FEATURES.flatMap(item => [item.title, item.description, item.imageAlt]),

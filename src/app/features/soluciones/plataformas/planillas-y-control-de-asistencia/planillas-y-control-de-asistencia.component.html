@@ -3,8 +3,8 @@
     <p class="module-label" appReveal="left">{{ 'Planillas y Control de Asistencia' | translate }}</p>
     <div class="hero-content">
       <div class="hero-copy" appReveal="left" [appRevealDelay]="80">
-        <h1 id="payroll-title"><span class="hero-title-accent">{{ 'Optimiza' | translate }}</span> {{ 'tus' | translate }}<br><span class="hero-title-detail">{{ 'procesos administrativos' | translate }}</span></h1>
-        <p>{{ 'El software modular y SaaS, te permite acceder a' | translate }} <strong>{{ 'funcionalidades avanzadas sin complicaciones' | translate }}</strong>{{ ', adaptándose a las necesidades específicas de tu organización.' | translate }}</p>
+        <h1 id="payroll-title"><span class="hero-title-accent">{{ 'Calculo preciso,' | translate }}</span> {{ 'automatizado y cumplimiento normativo laboral garantizado.' | translate }}</h1>
+        <p>{{ 'Automatiza el control de asistencia, legajos y cálculo de planillas en todos los regímenes laborales y sectores. Un software integral y personalizable, con más de 20 años de trayectoria, diseñado para dar precisión, control y respaldo normativo a tu operación.' | translate }}</p>
       </div>
       <img appReveal="right" [appRevealDelay]="160" [src]="assets + 'tabla-planillas-y-control.svg'" [alt]="'Vista del módulo Tipos de planilla de Empresarial-RH' | translate" width="2764" height="1570" fetchpriority="high">
     </div>
@@ -14,10 +14,11 @@
 <div class="payroll-container payroll-body">
   <section class="payroll-feature attendance-feature" aria-labelledby="attendance-title">
     <div class="feature-copy" appReveal="left">
-      <h2 id="attendance-title">{{ 'Cada horario cuenta,' | translate }}<br>{{ 'Cada registro también' | translate }}</h2>
-      <p>{{ 'Automatiza la captura de asistencia y lleva un control preciso de horarios, ausencias y horas extras. Reduce errores manuales y dedica más tiempo a la gestión de tu equipo.' | translate }}</p>
+      <h2 id="attendance-title">{{ 'Cada dato cuenta.' | translate }}<br>{{ 'Cada cálculo también.' | translate }}</h2>
       <ul class="feature-list">
-        @for (benefit of attendanceBenefits; track benefit) { <li><app-icon name="check" /><span>{{ benefit | translate }}</span></li> }
+        @for (benefit of attendanceBenefits; track benefit.title) {
+          <li><app-icon name="check" /><span><strong>{{ benefit.title | translate }}</strong> {{ benefit.description | translate }}</span></li>
+        }
       </ul>
     </div>
     <img class="attendance-photo" appReveal="right" [appRevealDelay]="80" [src]="assets + 'attendance-management.webp'" [alt]="'Profesional de recursos humanos revisando horarios y registros de asistencia' | translate" width="960" height="540" loading="lazy">
