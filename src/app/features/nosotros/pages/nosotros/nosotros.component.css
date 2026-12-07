@@ -42,3 +42,4 @@ app-value-card { flex: 0 0 calc((100% - 60px)/4); max-width: 250px; }
   .additional-services { margin-top: 40px; padding-bottom: 40px; }
 }
 @media (max-width: 480px) { h1 { font-size: 28px; } .hero-image { height: 240px; } .team-gallery { grid-template-columns: minmax(0,1fr); justify-items: center; gap: 20px; } .team-gallery img { max-width: 251px; } app-value-card { flex-basis: 100%; max-width: 280px; } }
+@media (min-width: 961px) { h1 { font-size: 36px; } }

@@ -27,3 +27,4 @@ h1 span { color: #61cce9; }
 @media (max-width: 480px) { h1 { font-size: 32px; } }
 @media (max-width: 1000px) and (min-width: 761px), (max-width: 480px) { .speed { top: -16px; right: 0; } .security { top: 20%; } }
 @media (max-width: 760px) { .security { top: 60%; } .compliance { bottom: -24px; } }
+@media (min-width: 961px) { h1 { font-size: 36px; } }

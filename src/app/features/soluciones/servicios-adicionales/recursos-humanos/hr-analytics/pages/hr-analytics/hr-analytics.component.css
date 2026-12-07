@@ -46,3 +46,4 @@ h2 { margin: 0 0 32px; font-size: 34px; font-weight: 750; line-height: 1.05; let
   .analytics-meeting { margin-top: 40px; }
 }
 @media (max-width: 420px) { h1 { font-size: 34px; } }
+@media (min-width: 961px) { h1 { font-size: 36px; } }

@@ -55,3 +55,4 @@ h1 span { display: block; max-width: 500px; color: #65cee9; }
   .data-center-meeting { margin-top: 40px; }
 }
 @media (max-width: 420px) { h1 { font-size: 32px; } }
+@media (min-width: 961px) { h1 { font-size: 36px; } }

@@ -50,3 +50,4 @@ h2 span { color: #147fad; }
   .audit-meeting { margin-top: 40px; }
 }
 @media (max-width: 420px) { h1 { font-size: 34px; } }
+@media (min-width: 961px) { h1 { font-size: 36px; } }
