@@ -32,7 +32,7 @@ h1 span { color: #63cde9; }
   .module-label { font-size: 14px; padding-inline: 16px; }
   .talent-hero-content { grid-template-columns: minmax(0,1fr); gap: 40px; margin-top: 28px; }
   h1 { font-size: 36px; }
-  .hero-copy p, .benefit-list span { text-align: left; }
+  .hero-copy p, .benefit-list span { text-align: justify; }
   .talent-features { padding-top: 44px; }
   .talent-feature { grid-template-columns: minmax(0,1fr); gap: 24px; }
   .talent-features .talent-feature + .talent-feature { margin-top: 44px; }

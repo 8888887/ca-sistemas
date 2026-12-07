@@ -40,7 +40,7 @@ h2 span { color: #147fad; }
   .hero-grid, .review-grid, .inspection-grid, .benefits-grid { grid-template-columns: minmax(0,1fr); }
   h1 { font-size: 38px; }
   h2 { font-size: 28px; }
-  .hero-description, .section-copy p, .benefit-list span { text-align: left; }
+  .hero-description, .section-copy p, .benefit-list span { text-align: justify; }
   .hero-description, .section-copy p { font-size: 15px; }
   .review-section, .inspection-section, .benefits-section { padding: 36px 0; }
   .review-grid { gap: 14px; }

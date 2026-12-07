@@ -49,7 +49,7 @@ h1 span { display: block; color: #65cee9; }
   .overview-copy, .overview-photo { grid-column: auto; grid-row: auto; }
   .feature-title { margin-bottom: 24px; font-size: 28px; }
   .simple-copy .feature-title { margin-bottom: 24px; }
-  .overview-copy p, .simple-copy p, .benefit-copy p { text-align: left; }
+  .overview-copy p, .simple-copy p, .benefit-copy p { text-align: justify; }
   .benefits-section { padding-top: 40px; }
   .benefits-title { font-size: 28px; }
   .process-benefits { gap: 32px; width: calc(100% - 40px); margin-top: 36px; }

@@ -35,7 +35,7 @@ h1 .hero-result { color: inherit; white-space: nowrap; }
   .consulting-hero { min-height: 0; padding: 140px 0 40px; }
   .hero-grid { grid-template-columns: minmax(0,1fr); gap: 32px; }
   h1 { margin-bottom: 20px; font-size: 36px; line-height: 1.15; }
-  .hero-description, .benefit-copy p { text-align: left; }
+  .hero-description, .benefit-copy p { text-align: justify; }
   .benefits-section { padding: 36px 0 40px; }
   .benefits-title { font-size: 28px; }
   .consulting-benefits { gap: 32px; width: calc(100% - 40px); margin-top: 36px; }

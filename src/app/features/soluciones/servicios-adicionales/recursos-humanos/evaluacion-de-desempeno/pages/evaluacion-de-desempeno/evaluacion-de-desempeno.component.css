@@ -30,7 +30,7 @@ h1 span { color: #65cee9; }
   .performance-hero { min-height: 0; padding: 140px 0 40px; }
   .hero-grid, .overview-grid { grid-template-columns: minmax(0,1fr); }
   h1 { font-size: 38px; }
-  .hero-description, .overview-copy p, .benefit-copy p { text-align: left; }
+  .hero-description, .overview-copy p, .benefit-copy p { text-align: justify; }
   .hero-description, .overview-copy p { font-size: 15px; }
   .overview-section { padding: 36px 0; }
   .overview-copy, .overview-photo { grid-column: auto; grid-row: auto; }

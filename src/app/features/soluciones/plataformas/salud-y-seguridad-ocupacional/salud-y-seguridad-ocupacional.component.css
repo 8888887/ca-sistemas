@@ -28,7 +28,7 @@ h1 span { color: #91def4; }
   .module-label { font-size: 14px; }
   .safety-hero-content { grid-template-columns: minmax(0,1fr); gap: 40px; margin-top: 28px; }
   h1 { font-size: 36px; }
-  .hero-copy p, .feature-copy p { text-align: left; }
+  .hero-copy p, .feature-copy p { text-align: justify; }
   .safety-features { padding-top: 44px; }
   .safety-feature, .safety-feature.is-reversed { grid-template-columns: minmax(0,1fr); gap: 24px; }
   .safety-features .safety-feature + .safety-feature { margin-top: 44px; }

@@ -32,7 +32,7 @@ h1 span { color: #63cde9; }
   .module-label { font-size: 14px; padding-inline: 16px; }
   .harassment-hero-content { grid-template-columns: minmax(0,1fr); gap: 40px; margin-top: 28px; }
   h1 { font-size: 36px; }
-  .hero-copy p, .benefit-list span { text-align: left; }
+  .hero-copy p, .benefit-list span { text-align: justify; }
   .harassment-features { padding-top: 44px; }
   .harassment-feature { grid-template-columns: minmax(0,1fr); gap: 24px; }
   .harassment-features .harassment-feature + .harassment-feature { margin-top: 44px; }

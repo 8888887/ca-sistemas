@@ -32,7 +32,7 @@ app-value-card { flex: 0 0 calc((100% - 60px)/4); max-width: 250px; }
   .story { padding-top: 36px; }
   .story-copy, .purpose-grid, .team-section, .values-grid, .additional-services { width: calc(100% - 40px); }
   .story .section-title { margin-bottom: 24px; }
-  .story p, .team-copy p { font-size: 15px; text-align: left; }
+  .story p, .team-copy p { font-size: 15px; text-align: justify; }
   .purpose-grid { grid-template-columns: minmax(0,1fr); gap: 24px; margin-top: 32px; }
   .team-section { margin-top: 36px; }
   .team-gallery { gap: 14px; }

@@ -32,7 +32,7 @@ h1 span { color: #65cee9; }
   .climate-hero { min-height: 0; padding: 140px 0 40px; }
   .hero-grid { grid-template-columns: minmax(0,1fr); gap: 32px; }
   h1 { font-size: 38px; }
-  .hero-description, .benefit-copy p { text-align: left; }
+  .hero-description, .benefit-copy p { text-align: justify; }
   .benefits-section { padding-top: 40px; }
   .benefits-title { font-size: 28px; }
   .climate-benefits { gap: 32px; width: calc(100% - 40px); margin-top: 36px; }

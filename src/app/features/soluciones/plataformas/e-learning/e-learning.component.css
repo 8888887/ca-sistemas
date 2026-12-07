@@ -33,7 +33,7 @@ h1 span { color: #63cde9; }
   .module-label { font-size: 14px; padding-inline: 16px; }
   .elearning-hero-content { grid-template-columns: minmax(0,1fr); gap: 40px; margin-top: 28px; }
   h1 { font-size: 36px; }
-  .hero-copy p, .benefit-list span { text-align: left; }
+  .hero-copy p, .benefit-list span { text-align: justify; }
   .elearning-features { padding-top: 44px; }
   .elearning-feature { grid-template-columns: minmax(0,1fr); gap: 24px; }
   .elearning-features .elearning-feature + .elearning-feature { margin-top: 44px; }

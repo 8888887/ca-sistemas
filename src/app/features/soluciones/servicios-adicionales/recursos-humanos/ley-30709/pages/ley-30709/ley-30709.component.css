@@ -31,7 +31,7 @@ h1 span { color: #65cee9; }
   .law-hero { min-height: 0; padding: 140px 0 40px; }
   .hero-grid, .law-feature { grid-template-columns: minmax(0,1fr); }
   h1 { font-size: 38px; }
-  .hero-description, .feature-copy p { font-size: 15px; text-align: left; }
+  .hero-description, .feature-copy p { font-size: 15px; text-align: justify; }
   .law-features .law-feature-section { padding: 36px 0; }
   .section-title { margin-bottom: 30px; }
   .feature-copy, .feature-photo, .is-reversed .feature-copy, .is-reversed .feature-photo { grid-column: auto; grid-row: auto; }

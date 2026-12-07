@@ -4,14 +4,7 @@
 
 <app-module-carousel />
 
-<section class="container sectors" aria-labelledby="sectors-title">
-  <h2 appReveal="left" id="sectors-title" class="section-title">{{ 'Nuestros' | translate }} <span>{{ 'sectores' | translate }}</span></h2>
-  <div class="sector-grid">
-    @for (sector of sectors; track sector.name; let position = $index) {
-      <figure [appReveal]="position < 3 ? 'left' : 'right'" [appRevealDelay]="position % 3 * 80"><img [src]="'/images/' + sector.image" alt="" width="300" height="450" loading="lazy"><figcaption>{{ sector.name | translate }}</figcaption></figure>
-    }
-  </div>
-</section>
+<app-sectors-carousel />
 
 <section class="container clients" aria-labelledby="clients-title">
   <h2 appReveal="left" id="clients-title" class="section-title">{{ 'Empresas líderes que confían en' | translate }}<br>{{ 'nuestra plataforma de RR.HH' | translate }}</h2>

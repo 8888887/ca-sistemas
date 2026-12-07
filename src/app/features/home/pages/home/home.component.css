@@ -1,9 +1,4 @@
 :host { display: block; }
-.sectors { padding-top: 10px; }
-.sector-grid { display: grid; grid-template-columns: repeat(5,1fr); gap: 16px; padding: 0 26px; }
-.sector-grid figure { margin: 0; position: relative; }
-.sector-grid img { width: 100%; height: auto; aspect-ratio: 2/3; object-fit: cover; }
-.sector-grid figcaption { position: absolute; inset: 0; display: grid; place-items: center; padding: 16px; color: white; font-size: 18.4px; font-weight: 700; line-height: 1.3; text-align: center; text-shadow: 0 1px 5px #0008; }
 .clients { padding-block: 34px 28px; }
 .client-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 10px 16px; }
 .client-grid img { width: 100%; height: auto; }
@@ -27,14 +22,12 @@
 @media (max-width: 1200px) { .service-grid { gap: 96px; } }
 @media (max-width: 1000px) { .service-grid { padding-inline: 30px; gap: 64px; } }
 @media (max-width: 760px) {
-  .sector-grid { display: flex; gap: 12px; padding: 0 0 8px; overflow-x: auto; scroll-snap-type: x mandatory; } .sector-grid figure { flex: 0 0 38%; scroll-snap-align: start; }
   .client-grid { grid-template-columns: repeat(2,1fr); gap: 2px 8px; }
   .stats { padding-block: 28px; } .stats-grid b { font-size: 17.6px; } .stats-grid span { font-size: 10.4px; } .stats-grid .partners b { font-size: 18.4px; }
   .service-grid { gap: 15px; padding: 0; } .service-card { padding: 25px 10px; min-height: 175px; } .service-card h3 { font-size: 14.4px; }
   .migration { gap: 12px; font-size: 14.4px; } .migration-link { gap: 10px; } .er-logo { width: 44px; } .migration-link app-icon { width: 26px; height: 26px; }
 }
 @media (max-width: 420px) { .service-grid { grid-template-columns: 1fr; } .service-card { min-height: 150px; } .service-card h3 { font-size: 17.6px; } }
-@media (max-width: 1100px) { .sector-grid figcaption { font-size: 16px; } .stats-grid strong { font-size: 64px; } }
-@media (max-width: 900px) { .sector-grid figcaption { font-size: 13.6px; } }
-@media (max-width: 760px) { .sector-grid figcaption { font-size: 12.8px; } .stats-grid strong { font-size: 48px; } }
+@media (max-width: 1100px) { .stats-grid strong { font-size: 64px; } }
+@media (max-width: 760px) { .stats-grid strong { font-size: 48px; } }
 @media (max-width: 480px) { .stats-grid strong { font-size: 40px; } }

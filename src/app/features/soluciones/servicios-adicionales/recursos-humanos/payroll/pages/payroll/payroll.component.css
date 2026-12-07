@@ -36,7 +36,7 @@ h2 { margin: 0 0 24px; font-size: 34px; font-weight: 750; line-height: 1.05; let
   .hero-grid, .overview-grid, .payroll-service-feature, .is-reversed .payroll-service-feature { grid-template-columns: minmax(0,1fr); }
   h1 { font-size: 38px; }
   h2 { font-size: 28px; }
-  .hero-description, .feature-copy > p, .benefit-list span { text-align: left; }
+  .hero-description, .feature-copy > p, .benefit-list span { text-align: justify; }
   .hero-description, .feature-copy > p { font-size: 15px; }
   .feature-copy, .feature-photo, .is-reversed .feature-copy, .is-reversed .feature-photo { grid-column: auto; grid-row: auto; }
   .overview-section, .payroll-service-feature-section, .payroll-service-feature-section.is-first { padding: 36px 0; }
