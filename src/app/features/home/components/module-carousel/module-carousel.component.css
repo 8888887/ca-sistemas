@@ -1,3 +1,4 @@
+:host { display: block; }
 .modules { padding-top: 44px; }
 .carousel-shell { position: relative; margin: 0 12px; }
 .module-card { display: grid; grid-template-columns: 1.5fr 1fr; gap: 30px; align-items: center; padding: 45px 75px; min-height: 365px; border: 1px solid transparent; border-radius: 28px; background: linear-gradient(var(--surface),var(--surface)) padding-box, linear-gradient(120deg,#ff747a,#ffce57,#00d4b6,#00a8df) border-box; }

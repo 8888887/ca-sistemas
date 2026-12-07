@@ -27,8 +27,8 @@ export const PAYROLL_FAQS: readonly FaqItem[] = [
     answer: 'Programación y gestión de horarios, turnos rotativos, tareo, ausencias y horas extras de tus colaboradores, vacaciones, excepciones, con información centralizada para facilitar la gestión administrativa, manejo de cuentas corrientes, conceptos variables, conceptos fijos, cálculo e interfaces.',
   },
   {
-    question: '¿Se integra con otros módulos?',
-    answer: 'Sí. El módulo permite la integración con otros componentes de Empresarial-RH. En una reunión podemos revisar el alcance que necesita tu organización.',
+    question: '¿Se integra con otros sistemas o ERP?',
+    answer: 'Sí. Nuestra Plataforma se integra con cualquier ERP, entre ellos SAP, ORACLE y MICROSOFT en sus diferentes versiones. En una reunión podemos revisar el alcance que necesita tu organización.',
   },
   {
     question: '¿Puedo personalizar los reportes?',

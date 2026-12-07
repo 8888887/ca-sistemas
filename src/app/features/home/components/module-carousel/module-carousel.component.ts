@@ -1,7 +1,7 @@
 import { RevealDirective } from '../../../../shared/directives/reveal/reveal.directive';
 import { TranslatePipe } from '../../../../shared/i18n/translate.pipe';
 import { DOCUMENT, isPlatformBrowser } from '@angular/common';
-import { ChangeDetectionStrategy, Component, DestroyRef, PLATFORM_ID, computed, inject, signal } from '@angular/core';
+import { ChangeDetectionStrategy, Component, DestroyRef, ElementRef, PLATFORM_ID, afterNextRender, computed, effect, inject, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { PLATFORM_SOLUTIONS } from '../../../../core/config/solutions.data';
 import { IconComponent } from '../../../../shared/ui/icon/icon.component';
@@ -26,19 +26,38 @@ export class ModuleCarouselComponent {
   protected readonly hovered = signal(false);
   protected readonly focused = signal(false);
   private readonly hidden = signal(this.document.hidden);
-  protected readonly rotating = computed(() => this.rotationEnabled() && !this.hovered() && !this.focused() && !this.hidden());
+  private readonly visible = signal(false);
+  protected readonly rotating = computed(() => this.visible() && this.rotationEnabled() && !this.hovered() && !this.focused() && !this.hidden());
 
   constructor() {
     if (!this.browser || !this.view) return;
-    const interval = this.view.setInterval(() => {
-      if (this.rotating()) this.move(1);
-    }, 5000);
+    const element = inject<ElementRef<HTMLElement>>(ElementRef).nativeElement;
+    let observer: IntersectionObserver | undefined;
+    afterNextRender(() => {
+      if (typeof IntersectionObserver === 'undefined') {
+        this.visible.set(true);
+        return;
+      }
+      observer = new IntersectionObserver(entries => {
+        const entry = entries.find(entry => entry.target === element);
+        if (entry) this.visible.set(entry.isIntersecting && entry.intersectionRatio >= 0.2);
+      }, { threshold: 0.2 });
+      observer.observe(element);
+    });
+    effect(onCleanup => {
+      if (!this.rotating()) return;
+      // A fresh five-second reading period starts whenever rotation resumes.
+      const interval = this.view!.setInterval(() => {
+        if (this.rotating()) this.move(1);
+      }, 5000);
+      onCleanup(() => this.view!.clearInterval(interval));
+    });
     const preferenceChanged = () => this.rotationEnabled.set(!this.preference?.matches);
     const visibilityChanged = () => this.hidden.set(this.document.hidden);
     this.preference?.addEventListener('change', preferenceChanged);
     this.document.addEventListener('visibilitychange', visibilityChanged);
     inject(DestroyRef).onDestroy(() => {
-      this.view!.clearInterval(interval);
+      observer?.disconnect();
       this.preference?.removeEventListener('change', preferenceChanged);
       this.document.removeEventListener('visibilitychange', visibilityChanged);
     });

@@ -46,8 +46,8 @@ export const TALENT_FEATURES: readonly TalentFeature[] = [
 
 export const TALENT_FAQS: readonly FaqItem[] = [
   {
-    question: '¿Qué procesos puedo gestionar con Empresarial-RH?',
-    answer: 'Puedes gestionar la selección, la incorporación de personal, las encuestas y las evaluaciones de desempeño.',
+    question: '¿Qué procesos puedo gestionar con este módulo de Gestión de Talento?',
+    answer: 'Puedes gestionar Requerimiento y selección de personal, onboarding, descripción de puestos, las encuestas y las evaluaciones de desempeño, capacitaciones, líneas de carrera y planes de sucesión.',
   },
   {
     question: '¿Puedo hacer seguimiento a los objetivos de mi equipo?',
