@@ -1,5 +1,11 @@
 /** Spanish source text is the lookup key; product and company names stay unchanged. */
 export const EN_TRANSLATIONS: Readonly<Record<string, string>> = {
+  'Organiza la seguridad laboral de tus trabajadores con cumplimientos normativos.': 'Manage your employees’ workplace safety in compliance with regulations.',
+  'Gestiona tu reclutamiento y selección, onboarding, descriptivos de puestos, encuestas y evaluaciones de desempeño.': 'Manage your recruitment and selection, onboarding, job descriptions, surveys and performance evaluations.',
+  '¿Se integra con otros sistemas o ERP?': 'Does it integrate with other systems or ERPs?',
+  'Sí. Nuestra Plataforma se integra con cualquier ERP, entre ellos SAP, ORACLE y MICROSOFT en sus diferentes versiones. En una reunión podemos revisar el alcance que necesita tu organización.': 'Yes. Our platform integrates with any ERP, including SAP, ORACLE and MICROSOFT in their different versions. In a meeting, we can review the scope your organization needs.',
+  '¿Qué procesos puedo gestionar con este módulo de Gestión de Talento?': 'Which processes can I manage with this Talent Management module?',
+  'Puedes gestionar Requerimiento y selección de personal, onboarding, descripción de puestos, las encuestas y las evaluaciones de desempeño, capacitaciones, líneas de carrera y planes de sucesión.': 'You can manage staffing requests and recruitment, onboarding, job descriptions, surveys and performance evaluations, training, career paths and succession plans.',
   'Explorar sectores': 'Explore sectors',
   'Sector anterior': 'Previous sector',
   'Siguiente sector': 'Next sector',
@@ -56,7 +62,7 @@ export const EN_TRANSLATIONS: Readonly<Record<string, string>> = {
   'Automatiza tu operación, reduce tiempos y costos en una sola plataforma.': 'Automate your operations and reduce time and costs on a single platform.',
   'Rapidez comprobada': 'Proven speed',
   'Cumplimiento legal': 'Legal compliance',
-  'Plataforma de Gestión de Talento': 'Talent Management Platform',
+  'Plataforma de Gestión de Talento Humano': 'Human Talent Management Platform',
   'Empresarial-RH gestiona reclutamiento y selección, onboarding, descriptivos de puestos, encuestas y evaluaciones de desempeño.': 'Empresarial-RH manages recruitment and selection, onboarding, job descriptions, surveys and performance evaluations.',
   'Organiza y optimiza': 'Organize and optimize',
   'el desarrollo de tu equipo con': 'your team’s development with',

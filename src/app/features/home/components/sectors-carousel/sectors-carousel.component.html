@@ -1,4 +1,7 @@
-<section class="sectors" aria-labelledby="sectors-title" [attr.aria-roledescription]="'carrusel' | translate">
+<section class="sectors" aria-labelledby="sectors-title" [attr.aria-roledescription]="'carrusel' | translate"
+  (mouseenter)="hovered.set(true)" (mouseleave)="hovered.set(false)"
+  (focusin)="focused.set(true)" (focusout)="onFocusOut($event)"
+  (pointerdown)="touching.set(true)">
   <h2 appReveal="left" id="sectors-title" class="section-title">{{ 'Nuestros' | translate }} <span>{{ 'sectores' | translate }}</span></h2>
   <div class="carousel-shell">
     <div #viewport id="sectors-viewport" class="sectors-viewport" tabindex="0" role="group"
@@ -16,5 +19,4 @@
     <button type="button" class="carousel-arrow previous" aria-controls="sectors-viewport" [attr.aria-label]="'Sector anterior' | translate" (click)="move(-1)"><app-icon name="arrow" /></button>
     <button type="button" class="carousel-arrow next" aria-controls="sectors-viewport" [attr.aria-label]="'Siguiente sector' | translate" (click)="move(1)"><app-icon name="arrow" /></button>
   </div>
-  <div class="carousel-position" role="status" aria-live="polite" aria-atomic="true" [attr.aria-label]="'Posición del carrusel' | translate">{{ index() + 1 }} / {{ sectors.length }}</div>
 </section>

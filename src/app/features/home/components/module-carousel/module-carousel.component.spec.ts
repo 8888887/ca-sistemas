@@ -68,7 +68,7 @@ describe('ModuleCarouselComponent', () => {
     tick(4999);
     expect(title()).toBe('Planillas y Control de Asistencia');
     tick(1);
-    expect(title()).toBe('Plataforma de Gestión de Talento');
+    expect(title()).toBe('Plataforma de Gestión de Talento Humano');
     expect(host.querySelector('.module-card img')!.getAttribute('src')).toContain('module-talent.webp');
     expect(host.querySelector('.more-link')!.getAttribute('href')).toBe('/soluciones/gestion-del-talento-humano');
     tick(20000);
@@ -97,7 +97,7 @@ describe('ModuleCarouselComponent', () => {
     section.dispatchEvent(new FocusEvent('focusout', { relatedTarget: null }));
     fixture.detectChanges();
     tick(5000);
-    expect(title()).toBe('Plataforma de Gestión de Talento');
+    expect(title()).toBe('Plataforma de Gestión de Talento Humano');
     tick(5000);
     expect(title()).toBe('Seguridad y Salud Ocupacional');
   }));
@@ -110,7 +110,7 @@ describe('ModuleCarouselComponent', () => {
     expect(title()).toBe('Planillas y Control de Asistencia');
     expect(host.querySelector('.module-card')!.getAttribute('aria-live')).toBe('polite');
     host.querySelector<HTMLButtonElement>('.next')!.click();
-    expect(title()).toBe('Plataforma de Gestión de Talento');
+    expect(title()).toBe('Plataforma de Gestión de Talento Humano');
   }));
 
   it('waits for the section to enter the viewport and restarts the reading period on re-entry', fakeAsync(() => {
@@ -125,13 +125,13 @@ describe('ModuleCarouselComponent', () => {
     tick(4999);
     expect(title()).toBe('Planillas y Control de Asistencia');
     tick(1);
-    expect(title()).toBe('Plataforma de Gestión de Talento');
+    expect(title()).toBe('Plataforma de Gestión de Talento Humano');
     setVisible(false);
     tick(15000);
-    expect(title()).toBe('Plataforma de Gestión de Talento');
+    expect(title()).toBe('Plataforma de Gestión de Talento Humano');
     setVisible(true);
     tick(4999);
-    expect(title()).toBe('Plataforma de Gestión de Talento');
+    expect(title()).toBe('Plataforma de Gestión de Talento Humano');
     tick(1);
     expect(title()).toBe('Seguridad y Salud Ocupacional');
   }));
