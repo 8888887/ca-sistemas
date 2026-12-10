@@ -17,7 +17,7 @@ export class ModuleCarouselComponent {
   protected readonly modules = [PLATFORM_SOLUTIONS[0], PLATFORM_SOLUTIONS[2], PLATFORM_SOLUTIONS[1], PLATFORM_SOLUTIONS[3], PLATFORM_SOLUTIONS[4]];
   protected readonly index = signal(0);
   protected readonly active = computed(() => this.modules[this.index()]);
-  protected readonly images = ['module-payroll.webp', 'module-talent.webp', 'module-safety.webp', 'module-talent.webp', 'module-payroll.webp'];
+  protected readonly images = ['module-payroll.webp', 'module-talent.webp', 'module-safety.webp', 'module-talent.webp', 'e-learning-modulo.png'];
   private readonly document = inject(DOCUMENT);
   private readonly view = this.document.defaultView;
   private readonly browser = isPlatformBrowser(inject(PLATFORM_ID));
